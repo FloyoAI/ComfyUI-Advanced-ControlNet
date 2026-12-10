@@ -66,7 +66,6 @@ NODE_CLASS_MAPPINGS = {
     # LOOSEControl
     #"ACN_ControlNetLoaderWithLoraAdvanced": ControlNetLoaderWithLoraAdvanced,
     # Deprecated
-    "LoadImagesFromDirectory": LoadImagesFromDirectory,
     "ScaledSoftControlNetWeights": ScaledSoftUniversalWeightsDeprecated,
     "SoftControlNetWeights": SoftControlNetWeightsDeprecated,
     "CustomControlNetWeights": CustomControlNetWeightsDeprecated,
@@ -123,7 +122,6 @@ NODE_DISPLAY_NAME_MAPPINGS = {
     # LOOSEControl
     #"ACN_ControlNetLoaderWithLoraAdvanced": "Load Adv. ControlNet Model w/ LoRA 🛂🅐🅒🅝",
     # Deprecated
-    "LoadImagesFromDirectory": "🚫Load Images [DEPRECATED] 🛂🅐🅒🅝",
     "ScaledSoftControlNetWeights": "Scaled Soft Weights 🛂🅐🅒🅝",
     "SoftControlNetWeights": "ControlNet Soft Weights 🛂🅐🅒🅝",
     "CustomControlNetWeights": "ControlNet Custom Weights 🛂🅐🅒🅝",
